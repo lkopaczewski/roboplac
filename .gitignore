@@ -1,0 +1,12 @@
+node_modules
+dist
+public/pyodide
+test-results
+
+# IDE / OS
+.idea/
+.DS_Store
+
+# Env & logs
+.env*
+*.log
