@@ -1,4 +1,4 @@
-# EV3 Sim
+# RoboPlac
 
 Webowy symulator robota LEGO EV3 z napędem różnicowym. Program w Pythonie napisany
 na kostkę (`from ev3dev.ev3 import *`) działa w przeglądarce **bez zmian**:
